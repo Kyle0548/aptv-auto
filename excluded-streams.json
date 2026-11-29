@@ -439,9 +439,55 @@
       "channel": "CHC动作电影",
       "url": "http://198.204.228.26/live/chcdz.m3u8",
       "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-1",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-3",
+      "url": "http://69.30.245.50/live/cctv3.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-4",
+      "url": "http://173.208.212.130:8181/1080p/cctv4.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-6",
+      "url": "http://74.91.26.218:82/live/cctv6hd.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-9",
+      "url": "http://198.204.228.26/live/cctv9hd.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-12",
+      "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CETV-3",
+      "url": "http://198.204.228.26/live/cetv3.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "河北卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "宁夏卫视",
+      "url": "http://198.204.228.26/live/nxws.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
     }
   ],
   "unavailable_channels": [
+    "CCTV-5",
     "世界地理"
   ]
 }
