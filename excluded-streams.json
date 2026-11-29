@@ -2,11 +2,6 @@
   "excluded": [
     {
       "channel": "CCTV-2",
-      "url": "http://198.204.228.26/live/cctv2hd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
-      "channel": "CCTV-2",
       "url": "http://107.150.60.122/live/cctv2hd.m3u8",
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
     },
@@ -31,24 +26,9 @@
       "reason": "CCTV-5 entry points to CCTV-5+; confirmed by video logo on 2026-11-30"
     },
     {
-      "channel": "CCTV-6",
-      "url": "http://198.204.228.26/live/cctv6hd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
-      "channel": "CCTV-7",
-      "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
       "channel": "CCTV-7",
       "url": "http://107.150.60.122/live/cctv7hd.m3u8",
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
-    },
-    {
-      "channel": "CCTV-8",
-      "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
     },
     {
       "channel": "CCTV-9",
@@ -56,49 +36,9 @@
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
     },
     {
-      "channel": "CCTV-9",
-      "url": "http://74.91.26.218:82/live/cctv9hd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
-      "channel": "CCTV-10",
-      "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
-      "channel": "CCTV-11",
-      "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
-      "channel": "CCTV-11",
-      "url": "http://198.204.228.26/live/cctv11hd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
       "channel": "CCTV-12",
       "url": "http://107.150.60.122/live/cctv12hd.m3u8",
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
-    },
-    {
-      "channel": "CCTV-13",
-      "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
-      "channel": "CCTV-14",
-      "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
-      "channel": "CCTV-17",
-      "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
-      "channel": "CETV-1",
-      "url": "http://198.204.228.26/live/cetv1hd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
     },
     {
       "channel": "CETV-3",
@@ -111,11 +51,6 @@
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
     },
     {
-      "channel": "文化精品",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
       "channel": "央视台球",
       "url": "http://107.150.60.122/live/ystq.m3u8",
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
@@ -124,21 +59,6 @@
       "channel": "第一剧场",
       "url": "http://107.150.60.122/live/dyjc.m3u8",
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
-    },
-    {
-      "channel": "风云剧场",
-      "url": "http://173.208.212.130:8181/720p/fyjc.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
-      "channel": "世界地理",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sjdl",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
-      "channel": "世界地理",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
     },
     {
       "channel": "广东卫视",
@@ -156,11 +76,6 @@
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
     },
     {
-      "channel": "湖南卫视",
-      "url": "http://74.91.26.218:82/live/hnwshd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
       "channel": "北京卫视",
       "url": "http://107.150.60.122/live/bjwshd.m3u8",
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
@@ -176,24 +91,9 @@
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
     },
     {
-      "channel": "黑龙江卫视",
-      "url": "http://198.204.228.26/live/hljwshd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
       "channel": "安徽卫视",
       "url": "http://107.150.60.122/live/ahwshd.m3u8",
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
-    },
-    {
-      "channel": "安徽卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
-      "channel": "安徽卫视",
-      "url": "http://198.204.228.26/live/ahwshd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
     },
     {
       "channel": "重庆卫视",
@@ -214,11 +114,6 @@
       "channel": "广西卫视",
       "url": "http://107.150.60.122/live/gxwshd.m3u8",
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
-    },
-    {
-      "channel": "广西卫视",
-      "url": "http://198.204.228.26/live/gxwshd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
     },
     {
       "channel": "贵州卫视",
@@ -251,11 +146,6 @@
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
     },
     {
-      "channel": "辽宁卫视",
-      "url": "http://198.204.228.26/live/lnwshd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
       "channel": "内蒙古卫视",
       "url": "http://107.150.60.122/live/nmgws.m3u8",
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
@@ -276,11 +166,6 @@
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
     },
     {
-      "channel": "山东卫视",
-      "url": "http://198.204.228.26/live/sdwshd.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
       "channel": "山西卫视",
       "url": "http://107.150.60.122/live/sxwshd.m3u8",
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
@@ -299,11 +184,6 @@
       "channel": "深圳卫视",
       "url": "http://107.150.60.122/live/szwshd.m3u8",
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
-    },
-    {
-      "channel": "深圳卫视",
-      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
     },
     {
       "channel": "三沙卫视",
@@ -332,18 +212,8 @@
     },
     {
       "channel": "大湾区卫视",
-      "url": "http://198.204.228.26/live/nfws.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
-    },
-    {
-      "channel": "大湾区卫视",
       "url": "http://107.150.60.122/live/nfws.m3u8",
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
-    },
-    {
-      "channel": "广西新闻",
-      "url": "http://198.204.228.26/live/gxxw.m3u8",
-      "reason": "Redirected to a blocked shopping/mismatched channel source"
     },
     {
       "channel": "广西新闻",
@@ -371,7 +241,5 @@
       "reason": "Source redirected CCTV-labelled streams to phone-shopping video (observed 2026-11-30)"
     }
   ],
-  "unavailable_channels": [
-    "世界地理"
-  ]
+  "unavailable_channels": []
 }
