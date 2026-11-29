@@ -212,3 +212,29 @@ jobs:
             git commit -m 'Update deduplicated APTV playlist'
             git push
           fi
+      - name: Capture CCTV-5 sample on manual changes
+        if: github.event_name != 'schedule'
+        continue-on-error: true
+        timeout-minutes: 3
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/aptv-diag"
+          "$RUNNER_TEMP/aptv-diag/bin/pip" install --disable-pip-version-check --retries 1 --timeout 15 -q imageio-ffmpeg==0.8.2
+          "$RUNNER_TEMP/aptv-diag/bin/python" - <<'PYCODE'
+          import base64, os, subprocess
+          from pathlib import Path
+          import imageio_ffmpeg
+          lines = Path('result.m3u').read_text().splitlines()
+          index = next(i for i, line in enumerate(lines) if line.startswith('#EXTINF:') and line.endswith(',CCTV-5'))
+          url = lines[index + 1]
+          sample = Path(os.environ['RUNNER_TEMP']) / 'cctv5-sample.jpg'
+          try:
+              command = [imageio_ffmpeg.get_ffmpeg_exe(), '-hide_banner', '-loglevel', 'error', '-y', '-rw_timeout', '5000000', '-i', url, '-frames:v', '1', '-vf', 'scale=640:-2', '-q:v', '5', str(sample)]
+              result = subprocess.run(command, capture_output=True, timeout=25)
+              if sample.exists():
+                  print('APTV_CCTV5_SAMPLE_BASE64=' + base64.b64encode(sample.read_bytes()).decode())
+              else:
+                  print('CCTV-5 sample unavailable: ' + result.stderr.decode(errors='replace')[-1000:])
+          except Exception as error:
+              print('CCTV-5 sample unavailable: ' + str(error))
+          PYCODE
