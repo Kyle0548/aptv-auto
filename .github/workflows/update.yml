@@ -178,6 +178,11 @@ jobs:
                   if line.startswith('#EXTINF:') and i + 1 < len(previous_lines):
                       previous[key(name_of(line))] = previous_lines[i+1]
           for channel, entries in groups.items():
+              # CCTV-5 candidates were confirmed as shopping, unavailable, or actually CCTV-5+.
+              # Do not publish this channel until a specific correct playback URL is verified.
+              if re.sub(r'[\s_-]+', '', entries[0]['name']).casefold() == 'cctv5':
+                  unavailable.append(entries[0]['name'])
+                  continue
               allowed = [e for e in entries if results[e['cache']][0] != -1]
               for entry in entries:
                   if results[entry['cache']][0] == -1:
@@ -202,13 +207,13 @@ jobs:
           for entry in selected:
               output.extend(entry['block'])
           Path('result.m3u').write_text('\n'.join(output) + '\n', encoding='utf-8')
-          report = {'generated_utc': now, 'source': SOURCE, 'fetched_from': fetched_from, 'source_update_labels': update_labels, 'source_entries': source_entries, 'source_channels': len(groups), 'channels': len(selected), 'reachable_media_channels': verified, 'fallback_channels': len(selected) - verified, 'excluded_streams': len(excluded), 'unavailable_channels': unavailable, 'content_check': 'Known shopping hosts and CCTV5/5+ URL mismatch blocked; other channels are NOT identity-verified', 'unique_streams_probed': len(unique)}
+          report = {'generated_utc': now, 'source': SOURCE, 'fetched_from': fetched_from, 'source_update_labels': update_labels, 'source_entries': source_entries, 'identity_pending_channels': ['CCTV-5'], 'source_channels': len(groups), 'channels': len(selected), 'reachable_media_channels': verified, 'fallback_channels': len(selected) - verified, 'excluded_streams': len(excluded), 'unavailable_channels': unavailable, 'content_check': 'Known shopping hosts and CCTV5/5+ URL mismatch blocked; other channels are NOT identity-verified', 'unique_streams_probed': len(unique)}
           Path('status.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
           summary = json.dumps(report, ensure_ascii=False, indent=2)
           print(summary)
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
               f.write('### APTV playlist update\n\n' + chr(96)*3 + 'json\n' + summary + '\n' + chr(96)*3 + '\n')
-          Path('README.md').write_text('# APTV 自动去重订阅\n\n订阅地址：https://raw.githubusercontent.com/' + os.environ['GITHUB_REPOSITORY'] + '/main/result.m3u\n\n每 6 小时自动抓取一次指定来源（优先直连 GitHub 原始文件，中转地址作为备用，并自动重试）；同名频道保留一条线路，保留台标、EPG、分组及所选线路的播放选项。优先选择媒体片段可访问且分辨率标注较高的线路；全部探测失败时保留来源中的首条线路，避免丢失频道。不同频道不合并，单独的更新时间提示转为注释。已确认的电话购物来源和 CCTV-5 错指向 CCTV-5+ 的地址会被排除（含重定向目的地），即使它们测速正常也不选用。曾确认的问题地址会持续记忆，探测超时也不会重新启用。排除记录见 excluded-streams.json。若某频道只剩被排除的线路，暂不输出该频道。测速成功不代表频道内容正确，也不代表官方直播无广告。\n\n探测来自 GitHub 运行环境，不能保证 iOS 所在网络均可播放。源地址可能提供旧列表，状态中的源更新时间可供核对。抓取失败时工作流报错并保留上次结果。\n\n运行结果见 [status.json](status.json)；也可在 Actions 中手动运行。GitHub 定时任务可能延迟或被平台停用，若长时间不更新请查看 Actions。\n', encoding='utf-8')
+          Path('README.md').write_text('# APTV 自动去重订阅\n\n订阅地址：https://raw.githubusercontent.com/' + os.environ['GITHUB_REPOSITORY'] + '/main/result.m3u\n\n每 6 小时自动抓取一次指定来源（优先直连 GitHub 原始文件，中转地址作为备用，并自动重试）；同名频道保留一条线路，保留台标、EPG、分组及所选线路的播放选项。优先选择媒体片段可访问且分辨率标注较高的线路；全部探测失败时保留来源中的首条线路，避免丢失频道。不同频道不合并，单独的更新时间提示转为注释。已确认的电话购物来源和 CCTV-5 错指向 CCTV-5+ 的地址会被排除（含重定向目的地），即使它们测速正常也不选用。曾确认的问题地址会持续记忆，探测超时也不会重新启用。排除记录见 excluded-streams.json。若某频道只剩被排除的线路，暂不输出该频道。测速成功不代表频道内容正确，也不代表官方直播无广告。CCTV-5 因现有候选被用户证实为购物、不可用或 CCTV-5+ 错标，暂不输出；需核实具体正确播放地址后恢复，不能靠更改节目单掩盖错台。\n\n探测来自 GitHub 运行环境，不能保证 iOS 所在网络均可播放。源地址可能提供旧列表，状态中的源更新时间可供核对。抓取失败时工作流报错并保留上次结果。\n\n运行结果见 [status.json](status.json)；也可在 Actions 中手动运行。GitHub 定时任务可能延迟或被平台停用，若长时间不更新请查看 Actions。\n', encoding='utf-8')
           PY
       - name: Publish playlist and update status
         run: |
@@ -219,29 +224,3 @@ jobs:
             git commit -m 'Update deduplicated APTV playlist'
             git push
           fi
-      - name: Capture CCTV-5 sample on manual changes
-        if: github.event_name != 'schedule'
-        continue-on-error: true
-        timeout-minutes: 3
-        shell: bash
-        run: |
-          python3 -m venv "$RUNNER_TEMP/aptv-diag"
-          "$RUNNER_TEMP/aptv-diag/bin/pip" install --disable-pip-version-check --retries 1 --timeout 15 -q imageio-ffmpeg==0.8.2
-          "$RUNNER_TEMP/aptv-diag/bin/python" - <<'PYCODE'
-          import base64, os, subprocess
-          from pathlib import Path
-          import imageio_ffmpeg
-          lines = Path('result.m3u').read_text().splitlines()
-          index = next(i for i, line in enumerate(lines) if line.startswith('#EXTINF:') and line.endswith(',CCTV-5'))
-          url = lines[index + 1]
-          sample = Path(os.environ['RUNNER_TEMP']) / 'cctv5-sample.jpg'
-          try:
-              command = [imageio_ffmpeg.get_ffmpeg_exe(), '-hide_banner', '-loglevel', 'error', '-y', '-rw_timeout', '5000000', '-i', url, '-frames:v', '1', '-vf', 'scale=640:-2', '-q:v', '5', str(sample)]
-              result = subprocess.run(command, capture_output=True, timeout=25)
-              if sample.exists():
-                  print('APTV_CCTV5_SAMPLE_BASE64=' + base64.b64encode(sample.read_bytes()).decode())
-              else:
-                  print('CCTV-5 sample unavailable: ' + result.stderr.decode(errors='replace')[-1000:])
-          except Exception as error:
-              print('CCTV-5 sample unavailable: ' + str(error))
-          PYCODE
