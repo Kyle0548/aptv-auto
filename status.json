@@ -1,13 +1,19 @@
 {
-  "generated_utc": "2026-11-29T20:41:52.558962+00:00",
+  "generated_utc": "2026-11-29T22:44:02.895042+00:00",
   "source": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
   "fetched_from": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
   "source_update_labels": [
     "2026-08-27 14:06:22"
   ],
   "source_entries": 1619,
-  "channels": 588,
-  "reachable_media_channels": 242,
-  "fallback_channels": 346,
+  "source_channels": 588,
+  "channels": 587,
+  "reachable_media_channels": 243,
+  "fallback_channels": 344,
+  "excluded_streams": 74,
+  "unavailable_channels": [
+    "世界地理"
+  ],
+  "content_check": "Known shopping hosts and CCTV5/5+ URL mismatch blocked; other channels are NOT identity-verified",
   "unique_streams_probed": 1554
 }
