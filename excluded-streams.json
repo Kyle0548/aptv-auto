@@ -504,6 +504,11 @@
       "channel": "天津体育",
       "url": "http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub",
       "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "风云足球",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
     }
   ],
   "unavailable_channels": [
