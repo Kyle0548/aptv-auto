@@ -509,6 +509,41 @@
       "channel": "风云足球",
       "url": "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub",
       "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-1",
+      "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-2",
+      "url": "http://192.151.150.154/live/cctv2hd.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-11",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv11.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-14",
+      "url": "http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "黑龙江卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "江西卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "云南卫视",
+      "url": "http://192.151.150.154/live/ynwshd.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
     }
   ],
   "unavailable_channels": [
