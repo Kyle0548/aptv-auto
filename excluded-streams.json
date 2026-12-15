@@ -644,9 +644,35 @@
       "channel": "西藏卫视",
       "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws",
       "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-1",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv1.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "兵器科技",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gfjs",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "山西卫视",
+      "url": "http://204.12.221.218:8181/3m1080p/sxws.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "陕西卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "广西国际",
+      "url": "http://192.151.150.154/live/gxgj.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
     }
   ],
   "unavailable_channels": [
+    "CCTV-1",
     "CCTV-5",
     "世界地理"
   ]
