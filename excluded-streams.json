@@ -669,11 +669,127 @@
       "channel": "广西国际",
       "url": "http://192.151.150.154/live/gxgj.m3u8",
       "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-3",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-7",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CETV-1",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cetv1hd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "怀旧剧场",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hjjc",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "女性时尚",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "风云足球",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyzq",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "电视指南",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dszn",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "浙江卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "重庆卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "东方卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "广西卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "贵州卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "河南卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "吉林卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "青海卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "山东卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "山西卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "天津卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "云南卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "广西新闻",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxxw",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "厦门卫视",
+      "url": "http://198.204.228.26/live/xmws.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "厦门卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CHC家庭影院",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
     }
   ],
   "unavailable_channels": [
     "CCTV-1",
     "CCTV-5",
+    "电视指南",
     "世界地理"
   ]
 }
