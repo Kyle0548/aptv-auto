@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T08:42:58.412331+00:00",
+  "generated_utc": "2026-12-16T21:14:00.553459+00:00",
   "source": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
   "fetched_from": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
   "source_update_labels": [
@@ -11,9 +11,9 @@
   ],
   "source_channels": 588,
   "channels": 584,
-  "reachable_media_channels": 232,
-  "fallback_channels": 352,
-  "excluded_streams": 157,
+  "reachable_media_channels": 220,
+  "fallback_channels": 364,
+  "excluded_streams": 158,
   "unavailable_channels": [
     "CCTV-1",
     "CCTV-5",
