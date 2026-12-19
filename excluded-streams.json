@@ -879,6 +879,21 @@
       "channel": "广西国际",
       "url": "http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub",
       "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "北京卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "广东新闻",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "广东民生",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/gdgga.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
     }
   ],
   "unavailable_channels": [
@@ -886,6 +901,7 @@
     "CCTV-5",
     "CCTV-9",
     "电视指南",
-    "世界地理"
+    "世界地理",
+    "广东民生"
   ]
 }
