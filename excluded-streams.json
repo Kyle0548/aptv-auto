@@ -904,6 +904,16 @@
       "channel": "广东珠江",
       "url": "http://38.75.136.137:98/gslb/dsdqpub/gdzja.m3u8?auth=testpub",
       "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "广西新闻",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/gxxw.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CHC家庭影院",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
     }
   ],
   "unavailable_channels": [
