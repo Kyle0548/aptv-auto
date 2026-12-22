@@ -914,6 +914,56 @@
       "channel": "CHC家庭影院",
       "url": "http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub",
       "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-11",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "风云剧场",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "怀旧剧场",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "高尔夫网球",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "广东卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "山东卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "四川卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "三沙卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "大湾区卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "广西国际",
+      "url": "http://198.204.228.26/live/gxgj.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
     }
   ],
   "unavailable_channels": [
@@ -922,6 +972,8 @@
     "CCTV-9",
     "电视指南",
     "世界地理",
-    "广东民生"
+    "广东民生",
+    "大湾区卫视",
+    "广西国际"
   ]
 }
