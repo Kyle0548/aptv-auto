@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25T18:50:33.858314+00:00",
+  "generated_utc": "2026-12-26T06:12:02.250109+00:00",
   "source": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
   "fetched_from": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
   "source_update_labels": [
@@ -10,14 +10,15 @@
     "CCTV-5"
   ],
   "source_channels": 588,
-  "channels": 580,
-  "reachable_media_channels": 172,
-  "fallback_channels": 408,
-  "excluded_streams": 195,
+  "channels": 579,
+  "reachable_media_channels": 211,
+  "fallback_channels": 368,
+  "excluded_streams": 197,
   "unavailable_channels": [
     "CCTV-1",
     "CCTV-5",
     "CCTV-9",
+    "CCTV-11",
     "电视指南",
     "世界地理",
     "广东民生",
