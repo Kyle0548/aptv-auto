@@ -984,6 +984,11 @@
       "channel": "河南卫视",
       "url": "http://173.208.212.130:8181/720p/haws.m3u8",
       "reason": "Redirected to a blocked shopping/mismatched channel source"
+    },
+    {
+      "channel": "CCTV-2",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv2.m3u8",
+      "reason": "Redirected to a blocked shopping/mismatched channel source"
     }
   ],
   "unavailable_channels": [
