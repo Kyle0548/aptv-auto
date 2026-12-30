@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T06:48:22.432222+00:00",
+  "generated_utc": "2026-12-30T23:34:34.333035+00:00",
   "source": "https://gh-proxy.com/https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
   "fetched_from": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
   "source_update_labels": [
@@ -10,10 +10,10 @@
     "CCTV-5"
   ],
   "source_channels": 588,
-  "channels": 577,
-  "reachable_media_channels": 219,
-  "fallback_channels": 358,
-  "excluded_streams": 201,
+  "channels": 576,
+  "reachable_media_channels": 211,
+  "fallback_channels": 365,
+  "excluded_streams": 203,
   "unavailable_channels": [
     "CCTV-1",
     "CCTV-5",
@@ -25,7 +25,8 @@
     "大湾区卫视",
     "重庆新闻",
     "广西新闻",
-    "广西国际"
+    "广西国际",
+    "闯关东"
   ],
   "content_check": "Known shopping hosts and CCTV5/5+ URL mismatch blocked; other channels are NOT identity-verified",
   "unique_streams_probed": 1584
